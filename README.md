@@ -16,7 +16,7 @@ Une analyse comparative accompagnée d'un tableau de synthèse et d'une conclusi
 ## Membres du groupe
 - BICHARAR Safwane — @Safwane03 (Owner)
 - ROUGHAL Hajar — @hajarrg4002
-- IDRISSI Ikram — @ikrameidrissi03
+- IDRISSI Ikrame — @ikrameidrissi03
 - BENOMAR Abir — @abenomar1791
 - EL OMARI Ikhlas — @Ikhlas42
 
