@@ -19,3 +19,12 @@ Une base de données classique (relationnelle comme PostgreSQL/MySQL ou NoSQL co
 ## 4. Application au cas concret (paiements et règlements)
 - **Atout :** traitement rapide des opérations quotidiennes et calcul instantané des soldes.
 - **Limite :** difficulté à prouver de manière neutre et infalsifiable l'historique des transactions entre plusieurs partenaires sans tiers de confiance central.
+## 5. Sécurité, coûts et performances
+- **Sécurité :** protection assurée par le contrôle d'accès (RBAC), l'authentification forte, le chiffrement des données au repos (TDE) et en transit (TLS/SSL), ainsi que la journalisation d'audit (logs) et la sauvegarde/restauration. En contrepartie, une compromission de l'administrateur ou du serveur central représente un point critique à sécuriser strictement.
+- **Coûts :** coûts de licence (selon le SGBD) ou d'hébergement cloud, maintenance et administration système, mais sans coût énergétique ou matériel lié à un consensus distribué multi-nœuds.
+- **Performances :** très bonne réactivité et faible latence en environnement centralisé ou répliqué, avec optimisation via l'indexation, le partitionnement et le cache, mais soumise aux limites de montée en charge verticale ou à la complexité de la distribution horizontale.
+
+## 6. Sources et références
+- Documentation officielle PostgreSQL : *Transactions and Concurrency / ACID*
+- Documentation officielle MySQL : *InnoDB Transaction Model and ACID Compliance*
+- Kleppmann, M. (2017). *Designing Data-Intensive Applications*. O'Reilly Media.
