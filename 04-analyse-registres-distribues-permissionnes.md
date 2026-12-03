@@ -23,7 +23,7 @@ Son architecture repose sur les éléments suivants :
 
 ### Schéma de l'architecture
 
-mermaid
+```mermaid
 flowchart TD
     A[Banque A] --> D[Réseau Hyperledger Fabric]
     B[Banque B] --> D
@@ -31,7 +31,7 @@ flowchart TD
     D --> E[Gestion des identités et des accès]
     D --> F[Validation des transactions]
     D --> G[Registres distribués]
-
+```
 
 ## 3. Fonctionnement et validation des transactions
 
@@ -48,14 +48,14 @@ Dans Hyperledger Fabric, le traitement d'une transaction suit plusieurs étapes 
 
 ### Schéma de fonctionnement
 
-mermaid
+```mermaid
 flowchart TD
     A[Participant autorisé] --> B[Proposition de transaction]
     B --> C[Endossement]
     C --> D[Ordonnancement]
     D --> E[Validation]
     E --> F[Enregistrement dans le registre]
-
+```
 
 ## 4. Contrôle des accès et confidentialité
 
@@ -81,6 +81,29 @@ Ces mécanismes permettent de renforcer la confidentialité et la sécurité des
 | Partage sécurisé des données | Nécessité de coordination entre les organisations |
 | Validation potentiellement plus rapide | Dépendance envers les règles de gouvernance du réseau |
 
+### 5.1. Analyse des coûts
+
+La mise en place d'un registre distribué permissionné implique plusieurs catégories de coûts :
+
+- Coûts de déploiement : installation des serveurs, configuration du réseau et intégration avec les systèmes existants.
+- Coûts de maintenance : mises à jour, surveillance du réseau, gestion des certificats et maintenance des équipements.
+- Coûts de gouvernance : coordination entre les organisations, définition des règles communes et gestion des droits d'accès.
+- Coûts de formation : formation du personnel à l'utilisation et à l'administration du système.
+
+Cependant, cette solution peut réduire certains coûts liés aux intermédiaires, au rapprochement des données et aux erreurs de traitement.
+
+### 5.2. Performances, latence et scalabilité
+
+- Performances : Hyperledger Fabric peut traiter efficacement les transactions grâce à son architecture permissionnée et à l'absence de minage.
+- Latence : elle correspond au temps nécessaire entre la soumission d'une transaction et sa confirmation. Elle dépend notamment du réseau et des règles de validation.
+- Scalabilité : elle représente la capacité du système à supporter une augmentation du nombre de participants et du volume des transactions.
+
+Les performances dépendent également du nombre de nœuds, de la configuration des blocs, des politiques d'endossement et des ressources informatiques disponibles.
+
+Comparé à une blockchain publique comme Bitcoin, Hyperledger Fabric peut offrir une validation plus rapide. Toutefois, une base de données classique peut être plus performante pour des opérations centralisées.
+
+Ces performances varient selon la configuration du réseau et les conditions d'utilisation. Aucun résultat chiffré n'est présenté en l'absence de tests expérimentaux.
+
 ## 6. Application dans le secteur bancaire
 
 Prenons un exemple fictif de trois banques utilisant un registre distribué permissionné pour suivre leurs transactions interbancaires.
@@ -97,12 +120,12 @@ La banque A souhaite transférer 10 000 DH à la banque B.
 
 ### Schéma de l'exemple bancaire
 
-mermaid
+```mermaid
 flowchart LR
     A[Banque A] -->|Transaction de 10 000 DH| R[Registre permissionné]
     R -->|Transaction validée| B[Banque B]
     C[Banque C] --- R
-
+```
 
 Cette solution peut faciliter la coordination entre les banques, améliorer la traçabilité des opérations et réduire les risques d'incohérence entre leurs systèmes.
 
