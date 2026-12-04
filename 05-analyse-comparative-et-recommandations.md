@@ -45,3 +45,16 @@ Cette section propose une mise en perspective des trois systèmes de stockage et
 * **Usage privilégié des bases de données classiques :** À réserver aux applications transactionnelles internes à haut débit et nécessitant une réversibilité ou une correction aisée (systèmes de paiement quotidiens, gestion des comptes clients et opérations courantes).
 * **Usage privilégié des registres distribués permissionnés (DLT) :** Idéal pour les cas d'usage interbancaires impliquant plusieurs institutions partenaires qui ne se font pas entièrement confiance, tels que les règlements-livraisons de titres, le trade finance ou la lutte contre la fraude transfrontalière.
 * **Usage des blockchains publiques :** À écarter pour le cœur des transactions bancaires sensibles en raison de la nature publique des données et des contraintes de performance, mais à surveiller pour l'interopérabilité avec les écosystèmes financiers décentralisés (DeFi) ou la tokenisation d'actifs.
+## 5.4. Critères de choix et arbitrages stratégiques pour les institutions financières
+
+### 5.4.1. Synthèse des critères d'arbitrage
+Le choix entre une base de données classique, une blockchain publique ou un registre distribué permissionné (DLT) dépend de l'équilibre recherché entre quatre dimensions clés :
+* **Le niveau de confiance inter-organisationnel :** Si les acteurs se font déjà entièrement confiance (système interne à une banque), la base de données classique l'emporte. S'ils ne se font pas totalement confiance mais appartiennent à un consortium contrôlé, le DLT est idéal.
+* **Les exigences de performance et de débit :** Les volumes massifs de transactions à ultra-faible latence imposent les architectures centralisées traditionnelles.
+* **La conformité réglementaire (RGPD et secret bancaire) :** La traçabilité publique et immuable des blockchains publiques pose des défis majeurs face au droit à l'oubli et à la confidentialité des données clients, là où les DLT permissionnés offrent des mécanismes de cloisonnement adaptés.
+
+### 5.4.2. Perspectives d'évolution et interopérabilité
+Les tendances actuelles du secteur bancaire s'orientent vers des **architectures hybrides** :
+* Utilisation des bases de données classiques pour le traitement transactionnel quotidien et hautement répétitif.
+* Intégration progressive des DLT (type Hyperledger Fabric ou Corda) pour la digitalisation des processus interbancaires, le Trade Finance (financement du commerce international) et la gestion des actifs numériques tokenisés.
+* Veille technologique sur les ponts d'interopérabilité permettant de connecter ces environnements fermés aux écosystèmes décentralisés externes de manière sécurisée et contrôlée.
