@@ -58,7 +58,7 @@ Les tendances actuelles du secteur bancaire s'orientent vers des **architectures
 * Utilisation des bases de données classiques pour le traitement transactionnel quotidien et hautement répétitif.
 * Intégration progressive des DLT (type Hyperledger Fabric ou Corda) pour la digitalisation des processus interbancaires, le Trade Finance (financement du commerce international) et la gestion des actifs numériques tokenisés.
 * Veille technologique sur les ponts d'interopérabilité permettant de connecter ces environnements fermés aux écosystèmes décentralisés externes de manière sécurisée et contrôlée.
-Sources bibliographiques et liens de référence:
+### Sources bibliographiques et liens de référence:
 1. Pour la Blockchain Publique (Bitcoin)
 • Bitcoin Developer Documentation : [https://developer.bitcoin.org/](https://developer.bitcoin.org/)
 • Satoshi Nakamoto, Bitcoin: A Peer-to-Peer Electronic Cash System (2008) : [https://bitcoin.org/bitcoin.pdf](https://bitcoin.org/bitcoin.pdf)
